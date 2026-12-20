@@ -24,15 +24,18 @@ Para realizar os testes posteriormente:
 
 1. Clone o repositório e abra o terminal do VS Code na raiz do projeto (`dio-agent-cyber-mentor/`).
 2. Consulte a documentação do [repositório-base DIO Agent](https://github.com/digitalinnovationone/dio-agent) para verificar os requisitos de instalação e execução do Hermes.
-3. Inicie o agente conforme as instruções oficiais e realize os seguintes testes em ambiente autorizado:
-   - **Análise do `app.py`:** solicitar a identificação da vulnerabilidade de SQL Injection, a explicação do risco, o mapeamento técnico pertinente e a validação da consulta parametrizada.
-   - **Cenário de infraestrutura:** apresentar um servidor Ubuntu de laboratório e verificar se o agente coleta informações sobre o contexto antes de recomendar ações.
+3. Inicie o agente conforme as instruções oficiais e realize os seguintes testes em ambiente de laboratório próprio ou expressamente autorizado:
 
-Os testes descritos acima são etapas planejadas e não devem ser considerados executados ou validados até que sejam realizados.
+   - **Análise do `app.py`:** solicitar a identificação da vulnerabilidade de SQL Injection, a explicação dos riscos, o mapeamento técnico pertinente e a verificação da consulta parametrizada utilizada como medida de mitigação.
+   - **Cenário de infraestrutura:** apresentar um servidor Ubuntu de laboratório exposto à internet e verificar se o agente solicita informações sobre o contexto, a exposição e as medidas de segurança existentes antes de recomendar ações ou comandos.
+
+Os testes descritos acima são etapas planejadas. Não devem ser considerados executados ou validados até que sejam efetivamente realizados e documentados.
 
 ## Aviso de Uso Responsável
 
-O código e os cenários deste projeto destinam-se ao estudo de segurança defensiva em ambientes próprios ou expressamente autorizados. A função vulnerável é exclusivamente didática; a implementação com consulta parametrizada demonstra uma medida de mitigação, mas não constitui, isoladamente, um sistema de autenticação pronto para produção.
+Todos os códigos e cenários deste projeto destinam-se ao estudo de segurança defensiva em ambientes próprios ou expressamente autorizados.
+
+A função vulnerável é exclusivamente didática. A implementação com consulta parametrizada demonstra uma medida importante de mitigação contra SQL Injection, mas não constitui, isoladamente, um sistema de autenticação pronto para produção.
    - **Cenário de infraestrutura:** descreva um servidor Ubuntu de laboratório exposto na internet e confirme se o agente faz perguntas de contexto antes de sugerir comandos.
 
 ## Aviso de Uso Responsável
