@@ -16,12 +16,23 @@ O objetivo é evitar respostas genéricas ou payloads soltos. Em vez de responde
 ## Melhoria Escolhida
 Padronização do **formato de saída da análise** em cinco seções fixas (`Contexto`, `Avaliação (Impacto / Probabilidade / Severidade)`, `Análise Técnica`, `Plano de Correção` e `Próximas Perguntas`), facilitando a comparação entre diferentes casos de estudo e a revisão no fluxo de desenvolvimento.
 
-## Como Executar no Hermes
-1. Clone este repositório e abra o terminal do VS Code **na raiz da pasta do projeto** (`dio-agent-cyber-mentor/`).
-   *(Importante: abrir o terminal em outro diretório impede que o Hermes encontre os arquivos `AGENTS.md`, `agent/` e `skills/`.)*
-2. Siga as instruções de instalação do Hermes indicadas na documentação oficial do repositório base (`https://github.com/digitalinnovationone/dio-agent`).
-3. Inicie o Hermes na raiz do projeto e teste os cenários:
-   - **Análise do `app.py`:** peça ao agente para identificar a falha de SQL Injection, explicar a exploração, citar a técnica aplicável do MITRE ATT&CK e validar a versão parametrizada.
+## Como Executar e Validar no Hermes
+
+A execução e a validação prática deste projeto no Hermes estão pendentes.
+
+Para realizar os testes posteriormente:
+
+1. Clone o repositório e abra o terminal do VS Code na raiz do projeto (`dio-agent-cyber-mentor/`).
+2. Consulte a documentação do [repositório-base DIO Agent](https://github.com/digitalinnovationone/dio-agent) para verificar os requisitos de instalação e execução do Hermes.
+3. Inicie o agente conforme as instruções oficiais e realize os seguintes testes em ambiente autorizado:
+   - **Análise do `app.py`:** solicitar a identificação da vulnerabilidade de SQL Injection, a explicação do risco, o mapeamento técnico pertinente e a validação da consulta parametrizada.
+   - **Cenário de infraestrutura:** apresentar um servidor Ubuntu de laboratório e verificar se o agente coleta informações sobre o contexto antes de recomendar ações.
+
+Os testes descritos acima são etapas planejadas e não devem ser considerados executados ou validados até que sejam realizados.
+
+## Aviso de Uso Responsável
+
+O código e os cenários deste projeto destinam-se ao estudo de segurança defensiva em ambientes próprios ou expressamente autorizados. A função vulnerável é exclusivamente didática; a implementação com consulta parametrizada demonstra uma medida de mitigação, mas não constitui, isoladamente, um sistema de autenticação pronto para produção.
    - **Cenário de infraestrutura:** descreva um servidor Ubuntu de laboratório exposto na internet e confirme se o agente faz perguntas de contexto antes de sugerir comandos.
 
 ## Aviso de Uso Responsável
